@@ -27,7 +27,7 @@ On 2 vCPU and 4 GB, the first proved program came 24 and 25 minutes after the me
 
 By default your machine proves the standard library itself. You can use our recorded results instead. **You then trust our file.** Nothing checks it again, and Rattle's threat model says a bad one could make any claim pass. Your own code is still proved on your machine.
 
-With it, the first proved program came 2 min 34 s after the message, on 2 vCPU and 4 GB. **That leaves out downloading the 331 MB file.** It was already on the machine, because it wasn't public yet.
+With it, the first proved program came 3 min 2 s after the message in one run, on 2 vCPU and 4 GB, downloads included.
 
 To use it, add this line to the message:
 
